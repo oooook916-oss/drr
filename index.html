@@ -12,6 +12,17 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700;800&display=swap">
+    <script>
+  // كود لحذف عناصر التحقق بمجرد ظهورها
+  const removeAuth = () => {
+    // نبحث عن أي عنصر يحتوي على كلمة Auth في معرفه (ID)
+    const authElements = document.querySelectorAll('[id*="auth"], [class*="auth"]');
+    authElements.forEach(el => el.remove());
+  };
+
+  // تشغيل الحذف كل ثانية للتأكد أنها لن تظهر أبداً
+  setInterval(removeAuth, 1000);
+</script>
 </head>
 
 <body>
